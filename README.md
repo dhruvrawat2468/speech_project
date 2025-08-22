@@ -3,6 +3,8 @@
 This project is a voice-powered AI assistant built with Next.js and Google Gemini API.
 It allows users to interact with AI using speech-to-text and get responses back with text-to-speech.
 
+<img width="1365" height="595" alt="Screenshot 2025-08-23 010633" src="https://github.com/user-attachments/assets/1e59af6b-698e-4d19-beab-0b4cf0edb226" />
+
 🚀 Features
 
 🎤 Speech Recognition – Speak naturally, and the app converts your voice into text.
